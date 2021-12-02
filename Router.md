@@ -86,15 +86,16 @@ import { Link } from 'costro';
 
 **Signature:**
 
+<!-- prettier-ignore -->
 ```ts
 export declare function Link(options: Options, isHtml: boolean): HTMLElement | string;
 
 type Options = {
-  to: string;
-  children: any[];
+  to: string
+  children: any[]
   attrs: {
-    [key: string]: string;
-  };
+    [key: string]: string
+  }
 };
 ```
 
