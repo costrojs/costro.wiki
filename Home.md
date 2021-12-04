@@ -2,15 +2,23 @@
 
 ## What is Costro?
 
-Costro is a new framework with a different approach: helping you **build fast web applications** with a **low level of dependency**. If you are concerned about your app's loading performance, this library makes sense as it is extremely lightweight compared to the competition (only 3 KB).
+Costro is a new lightweight framework with a different approach: helping you **build fast web applications** with a **low level of dependency**. If you are concerned about your app's loading performance, this library makes sense as it is extremely lightweight compared to the competition _(only 3 KB)_.
 
-Costro allows you to create components, store and router, in a single **small** package.
+Costro allows you to create Components with Store and a Router, all this with a unique and lightweight package.
 
 ```bash
 npm install costro
 ```
 
 ## Motivation
+
+Finding the framework that matches your needs without impacting web performance is not that easy these days. Popular librairies generally embed more and more code as the community and popularity increase.
+
+Single Web Applications do not benefit from page reloading to improve performance, so the JavaScript code embedded during the first load is heavier.
+
+In addition, we do not use 100% of the features included in the frontend frameworks and generally, the dependency part can be larger than the actual written code.
+
+Costro is lightweight and flexible to let you easily build high performance web applications.
 
 ### Virtual DOM
 
@@ -24,7 +32,7 @@ Costro does not use virtual DOM because it is, by definition, slower than carefu
 
 ### Template syntax
 
-Costro templates can be write in template string or with JSX, according to your needs.
+Costro templates can be written in template string or with JSX, depending on your needs.
 
 ### Local and global store
 
