@@ -57,6 +57,8 @@ const Home = class Home extends Component {
 };
 ```
 
+> 💡 If you implement the `constructor()` function on the class component, you should call `super(props)` before any other statement. Otherwise, props will not be available.
+
 Inject props in the route
 
 ```js
